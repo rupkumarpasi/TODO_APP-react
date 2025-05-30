@@ -1,0 +1,75 @@
+body{
+background-color: rgb(99 98 105)
+}
+
+
+.todo-output{
+    display: flex;
+    width: 100vw;
+    justify-content: center;
+    gap: 2rem;
+    height: 10vh;
+    align-items: end;
+}
+.container{
+      display: flex;
+    flex-direction: column;
+    width: 100vw;
+    height: 100vh;
+    gap: 30px;
+    align-items: center;
+}
+
+
+.input{
+      width: 350px;
+    height: 6vh;
+    border-radius: 12px;
+    border: none;
+    color: white;
+    font-size: 1.5rem;
+    padding: 8px;
+    background: black;
+    box-shadow: 0px 0px 10px #eb6161;
+}
+.button{
+      width: 70px;
+    height: 70px;
+    border-radius: 50%;
+    background: #000000;
+    color: white;
+    font-size: 1.5rem;
+    font-weight: 900;
+    border: none;
+}
+.list{
+      width: 450px;
+    height: 7vh;
+    border: 2px solid white;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 7px;
+    font-size: 1.5rem;
+    color: white;
+    border-radius: 10px;
+}
+
+.list p {
+  flex: 1; /* Allow paragraph to take available space */
+  margin: 0;
+  white-space: pre-wrap; /* Wrap text and preserve whitespace */
+  word-break: break-word;
+  overflow-wrap: break-word;
+}
+
+.clearall{
+      width: 300px;
+    height: 7vh;
+    border-radius: 50px;
+    border: none;
+    font-size: 1.5rem;
+    font-weight: 600;
+   
+}
+
